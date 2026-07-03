@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ТЕРМИНАЛ</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="ava.jpg" type="image/x-icon">
+</head>
+<body>
+  <div class="scanlines"></div>
+
+  <!-- Start screen -->
+  <div class="start-screen" id="startScreen">
+    <div class="start-box">
+      <p class="start-label">// СОВА ПИСЬМО ДОСТАВИЛО!</p>
+      <button class="start-btn" id="startBtn">[ СТАРТ ]</button>
+    </div>
+  </div>
+
+  <div class="terminal" id="terminal" style="display:none;">
+    <div class="terminal-header">
+      <span class="dot red"></span>
+      <span class="dot yellow"></span>
+      <span class="dot green"></span>
+      <span class="terminal-title">letter.txt — bash</span>
+    </div>
+    <div class="terminal-body">
+      <div class="output" id="output"></div>
+      <div class="input-line">
+        <span class="prompt">visitor@localhost:~$</span>
+        <span class="cursor-blink">█</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
